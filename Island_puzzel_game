@@ -1,0 +1,62 @@
+
+print("""
+───────▄█──────────█─────────█▄───────
+─────▐██──────▄█──███──█▄─────██▌─────
+────▐██▀─────█████████████────▀██▌────
+───▐██▌─────██████████████─────▐██▌───
+───████────████████████████────████───
+──▐█████──██████████████████──█████▌──
+───████████████████████████████████───
+────███████▀▀████████████▀▀███████────
+─────█████▌──▄▄─▀████▀─▄▄──▐█████─────
+───▄▄██████▄─▀▀──████──▀▀─▄██████▄▄───
+──██████████████████████████████████──
+─████████████████████████████████████─
+▐██████──███████▀▄██▄▀███████──██████▌
+▐█████────██████████████████────█████▌
+▐█████─────██████▀──▀██████─────█████▌
+─█████▄─────███────────███─────▄█████─
+──██████─────█──────────█─────██████──
+────█████────────────────────█████────
+─────█████──────────────────█████─────
+──────█████────────────────█████──────
+───────████───▄────────▄───████───────
+────────████─██────────██─████────────
+────────████████─▄██▄─████████────────
+───────████████████████████████───────
+───────████████████████████████───────
+────────▀█████████▀▀█████████▀────────
+──────────▀███▀────────▀███▀──────────
+
+""")
+#welcome to my island
+print("Welcome to my island ")
+print("There are two doors in front of you. a 🚪 red door and a 🚪 blue door")
+door_choice= input("Which door do you want to open? ").lower()
+
+#chech the user choice
+if door_choice =="red":
+    print("""Great! now you entered a room 
+          You found three boxes: 🎁white,🎁black, 🎁green""")
+    box_choice = input ("which box do you open? ").lower()
+
+    #ckeck the user choice for the first chest
+    if box_choice == "white":
+        print("Oops! You opened a box filled with snakes 🐍🐍🐍 ")
+    elif box_choice =="black":
+        print("Oops! You opened a box filled with spiders 🕷️🕷️🕷️")
+    elif box_choice =="green":
+        print("Congratulations! You found the treasure! 💰💰💰")
+
+    else:
+        print("Invalid choice! 🤷🤷🤷")
+
+elif door_choice == "blue":
+    print("""Oops! You choose the crocodile door 
+          Game over!
+          🎃🎃🎃
+          """)
+
+else:
+    print("Invalid choice! 🤷🤷🤷")
+
